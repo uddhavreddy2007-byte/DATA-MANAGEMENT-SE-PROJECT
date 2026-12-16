@@ -1,0 +1,6 @@
+{
+  "name": "VVITU CSE AIML — Department Management System",
+  "description": "Role-based Department Management System for VVITU CSE (AI & ML) organizing students, faculty, courses, allocations, timetables, attendance, and notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
